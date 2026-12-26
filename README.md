@@ -9,6 +9,8 @@ Write a letter to your future self, turn your wish into a shining star, and expl
 
 ## 🎬 Project Demo
 
+https://github.com/user-attachments/assets/94bd0a0f-f428-411f-99ac-47e11ce1af3a
+
 
 
 ---
