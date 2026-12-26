@@ -1,0 +1,8 @@
+
+.welcome-scene .year-title {
+    filter: drop-shadow(0 0 45px #e8c47740);
+}
+
+.welcome-scene .primary-button:hover {
+    box-shadow: 0 0 40px #e8c47740;
+}

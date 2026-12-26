@@ -1,0 +1,8 @@
+
+.intro-scene .year-title {
+    filter: drop-shadow(0 0 25px #e8c47720);
+}
+
+.intro-scene .scene-description {
+    max-width: 550px;
+}

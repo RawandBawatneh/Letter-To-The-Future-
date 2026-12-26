@@ -1,0 +1,53 @@
+
+.app {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    isolation: isolate;
+    overflow: hidden;
+
+    background: radial-gradient(
+        ellipse at 50% 85%,
+        #35204f 0%,
+        #141027 45%,
+        #080b1c 85%
+    );
+}
+
+.app-footer {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+
+    text-align: center;
+    color: var(--muted-text);
+    font-size: 10px;
+    letter-spacing: 3px;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.scene-indicators {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 10px;
+    z-index: 2;
+}
+
+.scene-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #ffffff30;
+    transition: all 0.4s;
+}
+
+.scene-dot.active {
+    background: var(--gold);
+    box-shadow: 0 0 10px var(--gold);
+}

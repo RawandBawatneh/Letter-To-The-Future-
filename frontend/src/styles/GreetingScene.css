@@ -1,0 +1,124 @@
+
+.greeting-scene {
+    overflow: hidden;
+}
+
+.greeting-content {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    max-width: 750px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.happy-new-year {
+    font-size: clamp(30px, 6vw, 65px);
+    color: var(--starlight);
+    margin-top: 15px;
+}
+
+.greeting-year {
+    font-size: clamp(110px, 22vw, 210px);
+
+    filter: drop-shadow(
+        0 0 45px #e8c47750
+    );
+}
+
+.personal-greeting {
+    margin-top: 20px;
+    color: var(--gold);
+}
+
+.personal-greeting h2 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin-top: 12px;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.personal-greeting p {
+    max-width: 550px;
+
+    color: var(--muted-text);
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin: 8px auto;
+}
+
+.personal-greeting .final-message {
+    color: var(--gold);
+
+    font-family: var(--font-heading);
+    font-size: 25px;
+    font-style: italic;
+
+    margin-top: 22px;
+}
+
+.greeting-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    margin-top: 35px;
+}
+
+.greeting-actions .primary-button {
+    margin-top: 0;
+}
+
+.restart-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 15px 30px;
+
+    border: 1px solid #b69cff50;
+    border-radius: 50px;
+
+    background: #ffffff05;
+    color: var(--muted-text);
+
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.restart-button:hover {
+    background: #b69cff15;
+    color: var(--starlight);
+}
+
+.share-error {
+    margin-top: 15px;
+    color: #f9a8d4;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .personal-greeting p {
+        font-size: 14px;
+    }
+
+    .personal-greeting .final-message {
+        font-size: 22px;
+    }
+
+    .greeting-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .greeting-actions button {
+        width: 220px;
+    }
+}
