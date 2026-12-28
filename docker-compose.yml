@@ -1,0 +1,23 @@
+services:
+  backend:
+    build: ./backend
+    image: letter-backend:1.0
+    container_name: letter-backend
+    ports:
+      - "8000:8000"
+    environment:
+      DB_PATH: /data/wishes.db
+    volumes:
+      - wishes_data:/data
+
+  frontend:
+    build: ./frontend
+    image: letter-frontend:1.0
+    container_name: letter-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  wishes_data:

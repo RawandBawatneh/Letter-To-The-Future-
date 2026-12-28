@@ -1,9 +1,16 @@
 
 import sqlite3
 from pathlib import Path
+import os
 
-DB_NAME = Path(__file__).resolve().parent / "wishes.db"
+DB_NAME = Path(
+    os.getenv(
+        "DB_PATH",
+        str(Path(__file__).resolve().parent / "wishes.db")
+    )
+)
 
+DB_NAME.parent.mkdir(parents=True, exist_ok=True)
 
 def get_connection():
     connection = sqlite3.connect(DB_NAME)
